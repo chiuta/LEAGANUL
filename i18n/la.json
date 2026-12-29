@@ -1,0 +1,62 @@
+{
+ "tagline": "areae lusoriae in vicinia",
+ "singular": "Area lusoria",
+ "fields": {
+  "surface": "Superficies",
+  "min_age": "Aetas minima",
+  "max_age": "Aetas maxima",
+  "fenced": "Saepta",
+  "lit": "Illuminata",
+  "wheelchair": "Aditus sellae rotatili",
+  "opening_hours": "Horae",
+  "operator": "Curator"
+ },
+ "reports": {
+  "ok": "✅ Bene",
+  "broken": "🔧 Instrumenta fracta",
+  "closed": "⛔ Clausa"
+ },
+ "landing": {
+  "headline": "Ubi hodie ludemus?",
+  "lead": "Areae lusoriae in Romania, ut in OpenStreetMap notantur, cum statu ab hominibus nuntiato.",
+  "cards": [
+   [
+    "🔧",
+    "Aliquid fractum?",
+    "Instrumentum laesum aut aream clausam nuntia."
+   ],
+   [
+    "🗺️",
+    "Prope te",
+    "Aream lusoriam proximam in tabula inveni."
+   ]
+  ],
+  "faq": [
+   [
+    "Suntne tutae?",
+    "Applicatio tutelam non inspicit. Instrumenta specta antequam ludatur."
+   ],
+   [
+    "Pervenitne nuntius ad curiam?",
+    "Minime. Ad reficiendum curatorem areae certiorem fac."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ita",
+  "no": "non",
+  "limited": "ex parte",
+  "sand": "harena",
+  "grass": "gramen",
+  "rubber": "cummis",
+  "tartan": "tartan",
+  "woodchips": "assulae ligneae",
+  "gravel": "glarea",
+  "concrete": "opus caementicium"
+ },
+ "filters": {
+  "fence": "🚧 Saepta",
+  "lit": "💡 Illuminata",
+  "wc": "♿ Pervium"
+ }
+}

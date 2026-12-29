@@ -1,0 +1,62 @@
+{
+ "tagline": "dětská hřiště v okolí",
+ "singular": "Hřiště",
+ "fields": {
+  "surface": "Povrch",
+  "min_age": "Minimální věk",
+  "max_age": "Maximální věk",
+  "fenced": "Oplocené",
+  "lit": "Osvětlené",
+  "wheelchair": "Přístup na vozíku",
+  "opening_hours": "Otevírací doba",
+  "operator": "Provozovatel"
+ },
+ "reports": {
+  "ok": "✅ V pořádku",
+  "broken": "🔧 Rozbité prvky",
+  "closed": "⛔ Zavřeno"
+ },
+ "landing": {
+  "headline": "Kde si dnes budeme hrát?",
+  "lead": "Dětská hřiště v Rumunsku podle značení v OpenStreetMap a jejich stav hlášený lidmi.",
+  "cards": [
+   [
+    "🔧",
+    "Něco je rozbité?",
+    "Nahlaste poškozené vybavení nebo zavřené hřiště."
+   ],
+   [
+    "🗺️",
+    "Ve vašem okolí",
+    "Najděte na mapě nejbližší hřiště."
+   ]
+  ],
+  "faq": [
+   [
+    "Jsou bezpečná?",
+    "Aplikace bezpečnost neověřuje. Před hraním si vybavení prohlédněte."
+   ],
+   [
+    "Dostane se hlášení na radnici?",
+    "Ne. Kvůli opravám upozorněte správce hřiště."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ano",
+  "no": "ne",
+  "limited": "omezeně",
+  "sand": "písek",
+  "grass": "tráva",
+  "rubber": "pryž",
+  "tartan": "tartan",
+  "woodchips": "dřevní štěpka",
+  "gravel": "štěrk",
+  "concrete": "beton"
+ },
+ "filters": {
+  "fence": "🚧 Oplocené",
+  "lit": "💡 Osvětlené",
+  "wc": "♿ Bezbariérové"
+ }
+}

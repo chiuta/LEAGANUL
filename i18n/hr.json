@@ -1,0 +1,62 @@
+{
+ "tagline": "dječja igrališta u blizini",
+ "singular": "Igralište",
+ "fields": {
+  "surface": "Podloga",
+  "min_age": "Najniža dob",
+  "max_age": "Najviša dob",
+  "fenced": "Ograđeno",
+  "lit": "Osvijetljeno",
+  "wheelchair": "Pristup kolicima",
+  "opening_hours": "Radno vrijeme",
+  "operator": "Upravitelj"
+ },
+ "reports": {
+  "ok": "✅ U redu",
+  "broken": "🔧 Pokvarene sprave",
+  "closed": "⛔ Zatvoreno"
+ },
+ "landing": {
+  "headline": "Gdje se danas igramo?",
+  "lead": "Dječja igrališta u Rumunjskoj, kako su označena u OpenStreetMap, i njihovo stanje prema prijavama ljudi.",
+  "cards": [
+   [
+    "🔧",
+    "Nešto pokvareno?",
+    "Prijavi oštećene sprave ili zatvoreno igralište."
+   ],
+   [
+    "🗺️",
+    "Blizu tebe",
+    "Pronađi najbliže igralište na karti."
+   ]
+  ],
+  "faq": [
+   [
+    "Jesu li sigurna?",
+    "Aplikacija ne provjerava sigurnost. Pogledaj sprave prije igre."
+   ],
+   [
+    "Stiže li prijava gradskoj upravi?",
+    "Ne. Za popravke obavijesti onoga tko upravlja igralištem."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "djelomično",
+  "sand": "pijesak",
+  "grass": "trava",
+  "rubber": "guma",
+  "tartan": "tartan",
+  "woodchips": "drvna sječka",
+  "gravel": "šljunak",
+  "concrete": "beton"
+ },
+ "filters": {
+  "fence": "🚧 Ograđeno",
+  "lit": "💡 Osvijetljeno",
+  "wc": "♿ Pristupačno"
+ }
+}

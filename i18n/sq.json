@@ -1,0 +1,62 @@
+{
+ "tagline": "kënde lojërash afër",
+ "singular": "Kënd lojërash",
+ "fields": {
+  "surface": "Sipërfaqja",
+  "min_age": "Mosha minimale",
+  "max_age": "Mosha maksimale",
+  "fenced": "I rrethuar",
+  "lit": "I ndriçuar",
+  "wheelchair": "Qasje me karrocë",
+  "opening_hours": "Orari",
+  "operator": "Operatori"
+ },
+ "reports": {
+  "ok": "✅ Në rregull",
+  "broken": "🔧 Pajisje të prishura",
+  "closed": "⛔ Mbyllur"
+ },
+ "landing": {
+  "headline": "Ku luajmë sot?",
+  "lead": "Kënde lojërash në Rumani, siç janë shënuar në OpenStreetMap, plus gjendja e raportuar nga njerëzit.",
+  "cards": [
+   [
+    "🔧",
+    "Diçka e prishur?",
+    "Raporto pajisje të dëmtuara ose një kënd të mbyllur."
+   ],
+   [
+    "🗺️",
+    "Pranë teje",
+    "Gjej në hartë këndin më të afërt të lojërave."
+   ]
+  ],
+  "faq": [
+   [
+    "A janë të sigurta?",
+    "Aplikacioni nuk e kontrollon sigurinë. Shiko pajisjet para se të luani."
+   ],
+   [
+    "A i shkon raporti bashkisë?",
+    "Jo. Për riparime, njofto atë që e administron këndin."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "po",
+  "no": "jo",
+  "limited": "e kufizuar",
+  "sand": "rërë",
+  "grass": "bar",
+  "rubber": "gomë",
+  "tartan": "tartan",
+  "woodchips": "ashkla druri",
+  "gravel": "zhavorr",
+  "concrete": "beton"
+ },
+ "filters": {
+  "fence": "🚧 I rrethuar",
+  "lit": "💡 I ndriçuar",
+  "wc": "♿ Me qasje"
+ }
+}

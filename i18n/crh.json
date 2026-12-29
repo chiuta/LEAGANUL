@@ -1,0 +1,62 @@
+{
+ "tagline": "yaqındaki balalar meydançıqları",
+ "singular": "Oyun meydançığı",
+ "fields": {
+  "surface": "Zemin",
+  "min_age": "Eñ kiçik yaş",
+  "max_age": "Eñ büyük yaş",
+  "fenced": "Aşlanğan",
+  "lit": "Yarıqlandırılğan",
+  "wheelchair": "Tegerekli kürsünen irişim",
+  "opening_hours": "İş saatları",
+  "operator": "İşletici"
+ },
+ "reports": {
+  "ok": "✅ Yahşı",
+  "broken": "🔧 Cihaz bozuq",
+  "closed": "⛔ Qapalı"
+ },
+ "landing": {
+  "headline": "Bugün qayda oynaymız?",
+  "lead": "Romaniyada balalar meydançıqları, OpenStreetMap'te belgilengeni kibi, ve insanlar bildirgen alı.",
+  "cards": [
+   [
+    "🔧",
+    "Bir şey sınıqmı?",
+    "Zararlanğan cihaznı yaki qapalı meydançıqnı bildir."
+   ],
+   [
+    "🗺️",
+    "Yanıñda",
+    "Haritada eñ yaqın meydançıqnı tap."
+   ]
+  ],
+  "faq": [
+   [
+    "Olar havfsızmı?",
+    "Programma havfsızlıqnı teşkermey. Oynamazdan evel cihazlarğa baq."
+   ],
+   [
+    "Haber belediyege bara mı?",
+    "Yoq. Tamir içün meydançıqnı işletkenge bildir."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ebet",
+  "no": "yoq",
+  "limited": "qısmen",
+  "sand": "qum",
+  "grass": "ot",
+  "rubber": "rezina",
+  "tartan": "tartan",
+  "woodchips": "aqaç yonqası",
+  "gravel": "çaqıl",
+  "concrete": "beton"
+ },
+ "filters": {
+  "fence": "🚧 Aşlanğan",
+  "lit": "💡 Yarıqlı",
+  "wc": "♿ İrişimli"
+ }
+}

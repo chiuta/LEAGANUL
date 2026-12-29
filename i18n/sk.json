@@ -1,0 +1,62 @@
+{
+ "tagline": "detské ihriská v okolí",
+ "singular": "Detské ihrisko",
+ "fields": {
+  "surface": "Povrch",
+  "min_age": "Minimálny vek",
+  "max_age": "Maximálny vek",
+  "fenced": "Oplotené",
+  "lit": "Osvetlené",
+  "wheelchair": "Prístup na vozíku",
+  "opening_hours": "Otváracie hodiny",
+  "operator": "Správca"
+ },
+ "reports": {
+  "ok": "✅ V poriadku",
+  "broken": "🔧 Pokazené prvky",
+  "closed": "⛔ Zatvorené"
+ },
+ "landing": {
+  "headline": "Kde sa dnes budeme hrať?",
+  "lead": "Detské ihriská v Rumunsku tak, ako sú označené v OpenStreetMap, plus ich stav podľa hlásení ľudí.",
+  "cards": [
+   [
+    "🔧",
+    "Niečo pokazené?",
+    "Nahlás poškodené prvky alebo zatvorené ihrisko."
+   ],
+   [
+    "🗺️",
+    "V tvojom okolí",
+    "Nájdi na mape najbližšie ihrisko."
+   ]
+  ],
+  "faq": [
+   [
+    "Sú ihriská bezpečné?",
+    "Aplikácia bezpečnosť nekontroluje. Pred hraním si prvky prezri."
+   ],
+   [
+    "Dostane sa hlásenie na mestský úrad?",
+    "Nie. O opravu požiadaj správcu ihriska."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "áno",
+  "no": "nie",
+  "limited": "obmedzene",
+  "sand": "piesok",
+  "grass": "tráva",
+  "rubber": "guma",
+  "tartan": "tartan",
+  "woodchips": "drevná štiepka",
+  "gravel": "štrk",
+  "concrete": "betón"
+ },
+ "filters": {
+  "fence": "🚧 Oplotené",
+  "lit": "💡 Osvetlené",
+  "wc": "♿ Bezbariérové"
+ }
+}

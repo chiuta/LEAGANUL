@@ -1,0 +1,62 @@
+{
+ "tagline": "place zabaw w pobliżu",
+ "singular": "Plac zabaw",
+ "fields": {
+  "surface": "Nawierzchnia",
+  "min_age": "Wiek od",
+  "max_age": "Wiek do",
+  "fenced": "Ogrodzony",
+  "lit": "Oświetlony",
+  "wheelchair": "Dostęp dla wózków",
+  "opening_hours": "Godziny",
+  "operator": "Zarządca"
+ },
+ "reports": {
+  "ok": "✅ W porządku",
+  "broken": "🔧 Zepsuty sprzęt",
+  "closed": "⛔ Zamknięty"
+ },
+ "landing": {
+  "headline": "Gdzie się dziś bawimy?",
+  "lead": "Place zabaw w Rumunii, tak jak oznaczono je w OpenStreetMap, plus ich stan według zgłoszeń ludzi.",
+  "cards": [
+   [
+    "🔧",
+    "Coś zepsute?",
+    "Zgłoś uszkodzony sprzęt lub zamknięty plac zabaw."
+   ],
+   [
+    "🗺️",
+    "Blisko ciebie",
+    "Znajdź na mapie najbliższy plac zabaw."
+   ]
+  ],
+  "faq": [
+   [
+    "Czy są bezpieczne?",
+    "Aplikacja nie sprawdza bezpieczeństwa. Obejrzyj sprzęt przed zabawą."
+   ],
+   [
+    "Czy zgłoszenie trafia do urzędu miasta?",
+    "Nie. W sprawie napraw powiadom zarządcę placu zabaw."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "tak",
+  "no": "nie",
+  "limited": "częściowo",
+  "sand": "piasek",
+  "grass": "trawa",
+  "rubber": "guma",
+  "tartan": "tartan",
+  "woodchips": "zrębki drewniane",
+  "gravel": "żwir",
+  "concrete": "beton"
+ },
+ "filters": {
+  "fence": "🚧 Ogrodzone",
+  "lit": "💡 Oświetlone",
+  "wc": "♿ Dostępne"
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "tagline": "yakındaki oyun parkları",
+ "singular": "Oyun parkı",
+ "fields": {
+  "surface": "Zemin",
+  "min_age": "En küçük yaş",
+  "max_age": "En büyük yaş",
+  "fenced": "Çitle çevrili",
+  "lit": "Aydınlatmalı",
+  "wheelchair": "Tekerlekli sandalye erişimi",
+  "opening_hours": "Saatler",
+  "operator": "İşletmeci"
+ },
+ "reports": {
+  "ok": "✅ Sorun yok",
+  "broken": "🔧 Bozuk oyuncak",
+  "closed": "⛔ Kapalı"
+ },
+ "landing": {
+  "headline": "Bugün nerede oynuyoruz?",
+  "lead": "Romanya'daki oyun parkları; OpenStreetMap'te etiketlendiği gibi, insanların bildirdiği durumlarıyla.",
+  "cards": [
+   [
+    "🔧",
+    "Bir şey mi bozuk?",
+    "Hasarlı oyuncağı ya da kapalı parkı bildir."
+   ],
+   [
+    "🗺️",
+    "Yakınında",
+    "Haritada en yakın oyun parkını bul."
+   ]
+  ],
+  "faq": [
+   [
+    "Güvenliler mi?",
+    "Uygulama güvenliği denetlemez. Oynamadan önce oyuncaklara bak."
+   ],
+   [
+    "Bildirim belediyeye ulaşır mı?",
+    "Hayır. Onarım için parkı işleten kuruma haber ver."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "evet",
+  "no": "hayır",
+  "limited": "kısıtlı",
+  "sand": "kum",
+  "grass": "çim",
+  "rubber": "kauçuk",
+  "tartan": "tartan",
+  "woodchips": "ağaç yongası",
+  "gravel": "çakıl",
+  "concrete": "beton"
+ },
+ "filters": {
+  "fence": "🚧 Çitli",
+  "lit": "💡 Aydınlatmalı",
+  "wc": "♿ Erişilebilir"
+ }
+}

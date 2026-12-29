@@ -1,0 +1,62 @@
+{
+ "tagline": "proksimaj ludejoj",
+ "singular": "Ludejo",
+ "fields": {
+  "surface": "Surfaco",
+  "min_age": "Minimuma aĝo",
+  "max_age": "Maksimuma aĝo",
+  "fenced": "Ĉirkaŭbarita",
+  "lit": "Lumigita",
+  "wheelchair": "Rulseĝa aliro",
+  "opening_hours": "Horaro",
+  "operator": "Funkciiganto"
+ },
+ "reports": {
+  "ok": "✅ En ordo",
+  "broken": "🔧 Difektitaj ludiloj",
+  "closed": "⛔ Fermita"
+ },
+ "landing": {
+  "headline": "Kie ni ludos hodiaŭ?",
+  "lead": "Ludejoj en Rumanio, kiel markite en OpenStreetMap, plus ilia stato raportita de homoj.",
+  "cards": [
+   [
+    "🔧",
+    "Ĉu io difektita?",
+    "Raportu difektitan ludilon aŭ fermitan ludejon."
+   ],
+   [
+    "🗺️",
+    "Proksime de vi",
+    "Trovu la plej proksiman ludejon sur la mapo."
+   ]
+  ],
+  "faq": [
+   [
+    "Ĉu ili estas sekuraj?",
+    "La aplikaĵo ne kontrolas sekurecon. Rigardu la ludilojn antaŭ ol ludi."
+   ],
+   [
+    "Ĉu raporto atingas la urbodomon?",
+    "Ne. Por riparoj informu tiun, kiu administras la ludejon."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jes",
+  "no": "ne",
+  "limited": "parte",
+  "sand": "sablo",
+  "grass": "herbo",
+  "rubber": "kaŭĉuko",
+  "tartan": "tartano",
+  "woodchips": "lignopecetoj",
+  "gravel": "gruzo",
+  "concrete": "betono"
+ },
+ "filters": {
+  "fence": "🚧 Ĉirkaŭbarita",
+  "lit": "💡 Lumigita",
+  "wc": "♿ Alirebla"
+ }
+}

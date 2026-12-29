@@ -1,0 +1,62 @@
+{
+ "tagline": "khelimasqe thana paśe",
+ "singular": "Khelimasqo than",
+ "fields": {
+  "surface": "Phuv",
+  "min_age": "Maj tikni bàrśa",
+  "max_age": "Maj bari bàrśa",
+  "fenced": "Phandlo bareça",
+  "lit": "Dudărdo",
+  "wheelchair": "Aresipen rotenqe skaminesa",
+  "opening_hours": "Programo",
+  "operator": "Operatori"
+ },
+ "reports": {
+  "ok": "✅ Laććho",
+  "broken": "🔧 Phagle bută",
+  "closed": "⛔ Phandlo"
+ },
+ "landing": {
+  "headline": "Kaj khelas avdives?",
+  "lead": "Khelimasqe thana ande Rumùnia, sar si markome ande OpenStreetMap, thaj lengo halo sar phendine e manuśa.",
+  "cards": [
+   [
+    "🔧",
+    "Vareso phaglo?",
+    "Phen kana si phagle bută vaj phandlo than."
+   ],
+   [
+    "🗺️",
+    "Paśal tute",
+    "Arakh pe harta o maj paśutno khelimasqo than."
+   ]
+  ],
+  "faq": [
+   [
+    "Si ćaćes bi darako?",
+    "I aplikàcia na dikhel i siguranca. Dikh e bută anglal o khelipen."
+   ],
+   [
+    "O raporto aresel ande primària?",
+    "Na. Vaś laććharipen, phen e manuśesqe savo ʒanel pal o than."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "va",
+  "no": "na",
+  "limited": "xari",
+  "sand": "poś",
+  "grass": "ćar",
+  "rubber": "gùma",
+  "tartan": "tartàno",
+  "woodchips": "kaśtesqe kotora",
+  "gravel": "barrorre",
+  "concrete": "betòno"
+ },
+ "filters": {
+  "fence": "🚧 Bareça",
+  "lit": "💡 Dudărde",
+  "wc": "♿ Aresimasqe"
+ }
+}

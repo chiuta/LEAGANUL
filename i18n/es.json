@@ -1,0 +1,62 @@
+{
+ "tagline": "parques infantiles cercanos",
+ "singular": "Parque infantil",
+ "fields": {
+  "surface": "Superficie",
+  "min_age": "Edad mínima",
+  "max_age": "Edad máxima",
+  "fenced": "Vallado",
+  "lit": "Iluminado",
+  "wheelchair": "Acceso en silla de ruedas",
+  "opening_hours": "Horario",
+  "operator": "Gestor"
+ },
+ "reports": {
+  "ok": "✅ Bien",
+  "broken": "🔧 Juegos rotos",
+  "closed": "⛔ Cerrado"
+ },
+ "landing": {
+  "headline": "¿Dónde jugamos hoy?",
+  "lead": "Parques infantiles de Rumanía, según las etiquetas de OpenStreetMap, más su estado según la gente.",
+  "cards": [
+   [
+    "🔧",
+    "¿Algo roto?",
+    "Informa de juegos dañados o de un parque cerrado."
+   ],
+   [
+    "🗺️",
+    "Cerca de ti",
+    "Encuentra en el mapa el parque infantil más próximo."
+   ]
+  ],
+  "faq": [
+   [
+    "¿Son seguros?",
+    "La app no comprueba la seguridad. Revisa los juegos antes de usarlos."
+   ],
+   [
+    "¿El aviso llega al ayuntamiento?",
+    "No. Para reparaciones, avisa a quien gestione el parque."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sí",
+  "no": "no",
+  "limited": "limitado",
+  "sand": "arena",
+  "grass": "césped",
+  "rubber": "caucho",
+  "tartan": "tartán",
+  "woodchips": "astillas de madera",
+  "gravel": "grava",
+  "concrete": "hormigón"
+ },
+ "filters": {
+  "fence": "🚧 Vallado",
+  "lit": "💡 Iluminado",
+  "wc": "♿ Accesible"
+ }
+}

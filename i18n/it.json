@@ -1,0 +1,62 @@
+{
+ "tagline": "parchi giochi vicini",
+ "singular": "Parco giochi",
+ "fields": {
+  "surface": "Pavimentazione",
+  "min_age": "Età minima",
+  "max_age": "Età massima",
+  "fenced": "Recintato",
+  "lit": "Illuminato",
+  "wheelchair": "Accesso in carrozzina",
+  "opening_hours": "Orari",
+  "operator": "Gestore"
+ },
+ "reports": {
+  "ok": "✅ Tutto bene",
+  "broken": "🔧 Giochi rotti",
+  "closed": "⛔ Chiuso"
+ },
+ "landing": {
+  "headline": "Dove giochiamo oggi?",
+  "lead": "I parchi giochi della Romania, come indicati in OpenStreetMap, più il loro stato secondo le segnalazioni delle persone.",
+  "cards": [
+   [
+    "🔧",
+    "Qualcosa di rotto?",
+    "Segnala un gioco danneggiato o un parco chiuso."
+   ],
+   [
+    "🗺️",
+    "Vicino a te",
+    "Trova sulla mappa il parco giochi più vicino."
+   ]
+  ],
+  "faq": [
+   [
+    "Sono sicuri?",
+    "L’app non verifica la sicurezza. Controlla i giochi prima di usarli."
+   ],
+   [
+    "La segnalazione arriva al municipio?",
+    "No. Per le riparazioni, avvisa chi gestisce il parco giochi."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sì",
+  "no": "no",
+  "limited": "parziale",
+  "sand": "sabbia",
+  "grass": "erba",
+  "rubber": "gomma",
+  "tartan": "tartan",
+  "woodchips": "trucioli di legno",
+  "gravel": "ghiaia",
+  "concrete": "cemento"
+ },
+ "filters": {
+  "fence": "🚧 Recintato",
+  "lit": "💡 Illuminato",
+  "wc": "♿ Accessibile"
+ }
+}

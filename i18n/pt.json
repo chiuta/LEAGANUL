@@ -1,0 +1,62 @@
+{
+ "tagline": "parques infantis por perto",
+ "singular": "Parque infantil",
+ "fields": {
+  "surface": "Piso",
+  "min_age": "Idade mínima",
+  "max_age": "Idade máxima",
+  "fenced": "Vedado",
+  "lit": "Iluminado",
+  "wheelchair": "Acesso em cadeira de rodas",
+  "opening_hours": "Horário",
+  "operator": "Operador"
+ },
+ "reports": {
+  "ok": "✅ Tudo bem",
+  "broken": "🔧 Equipamento partido",
+  "closed": "⛔ Fechado"
+ },
+ "landing": {
+  "headline": "Onde vamos brincar hoje?",
+  "lead": "Parques infantis na Roménia, tal como marcados no OpenStreetMap, mais o seu estado reportado pelas pessoas.",
+  "cards": [
+   [
+    "🔧",
+    "Algo partido?",
+    "Reporta equipamento danificado ou um parque fechado."
+   ],
+   [
+    "🗺️",
+    "Perto de ti",
+    "Encontra no mapa o parque infantil mais próximo."
+   ]
+  ],
+  "faq": [
+   [
+    "São seguros?",
+    "A aplicação não verifica a segurança. Observa o equipamento antes de brincar."
+   ],
+   [
+    "O reporte chega à câmara?",
+    "Não. Para reparações, avisa quem gere o parque."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sim",
+  "no": "não",
+  "limited": "limitado",
+  "sand": "areia",
+  "grass": "relva",
+  "rubber": "borracha",
+  "tartan": "tartan",
+  "woodchips": "aparas de madeira",
+  "gravel": "gravilha",
+  "concrete": "betão"
+ },
+ "filters": {
+  "fence": "🚧 Vedado",
+  "lit": "💡 Iluminado",
+  "wc": "♿ Acessível"
+ }
+}

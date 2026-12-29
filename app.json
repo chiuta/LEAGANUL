@@ -1,0 +1,340 @@
+{
+  "id": "leaganul",
+  "name": "LEAGĂNUL",
+  "tagline": "locuri de joacă aproape",
+  "singular": "Loc de joacă",
+  "icon": "🛝",
+  "color": "#9f2b00",
+  "data": "https://chiuta.ro/vatra-date/leaganul/",
+  "tag": "vatra-leaganul",
+  "version": "0.6.0",
+  "fields": {
+    "surface": "Suprafață",
+    "min_age": "Vârsta minimă",
+    "max_age": "Vârsta maximă",
+    "fenced": "Împrejmuit",
+    "lit": "Iluminat",
+    "wheelchair": "Acces cu scaun rulant",
+    "opening_hours": "Program",
+    "operator": "Administrator"
+  },
+  "values": {
+    "yes": "da",
+    "no": "nu",
+    "limited": "parțial",
+    "sand": "nisip",
+    "grass": "iarbă",
+    "rubber": "cauciuc",
+    "tartan": "tartan",
+    "woodchips": "tocătură de lemn",
+    "gravel": "pietriș",
+    "concrete": "beton"
+  },
+  "reports": {
+    "ok": "✅ În regulă",
+    "broken": "🔧 Echipament stricat",
+    "closed": "⛔ Închis"
+  },
+  "bad": [
+    "broken",
+    "closed"
+  ],
+  "filters": [
+    {
+      "id": "fence",
+      "tag": "fenced",
+      "value": "yes",
+      "label": "🚧 Împrejmuit"
+    },
+    {
+      "id": "lit",
+      "tag": "lit",
+      "value": "yes",
+      "label": "💡 Iluminat"
+    },
+    {
+      "id": "wc",
+      "tag": "wheelchair",
+      "value": "yes",
+      "label": "♿ Accesibil"
+    }
+  ],
+  "i18n": {
+    "en": {
+      "tagline": "playgrounds nearby",
+      "singular": "Playground",
+      "fields": {
+        "surface": "Surface",
+        "min_age": "Minimum age",
+        "max_age": "Maximum age",
+        "fenced": "Fenced",
+        "lit": "Lit",
+        "wheelchair": "Wheelchair access",
+        "opening_hours": "Hours",
+        "operator": "Operator"
+      },
+      "values": {
+        "yes": "yes",
+        "no": "no",
+        "limited": "limited",
+        "sand": "sand",
+        "grass": "grass",
+        "rubber": "rubber",
+        "tartan": "tartan",
+        "woodchips": "woodchips",
+        "gravel": "gravel",
+        "concrete": "concrete"
+      },
+      "reports": {
+        "ok": "✅ Fine",
+        "broken": "🔧 Broken equipment",
+        "closed": "⛔ Closed"
+      },
+      "filters": {
+        "fence": "🚧 Fenced",
+        "lit": "💡 Lit",
+        "wc": "♿ Accessible"
+      }
+    },
+    "hu": {
+      "tagline": "játszóterek a közelben",
+      "singular": "Játszótér",
+      "fields": {
+        "surface": "Burkolat",
+        "min_age": "Legkisebb életkor",
+        "max_age": "Legnagyobb életkor",
+        "fenced": "Bekerített",
+        "lit": "Megvilágított",
+        "wheelchair": "Kerekesszékkel",
+        "opening_hours": "Nyitvatartás",
+        "operator": "Üzemeltető"
+      },
+      "values": {
+        "yes": "igen",
+        "no": "nem",
+        "limited": "részben",
+        "sand": "homok",
+        "grass": "fű",
+        "rubber": "gumi",
+        "tartan": "tartán",
+        "woodchips": "faforgács",
+        "gravel": "kavics",
+        "concrete": "beton"
+      },
+      "reports": {
+        "ok": "✅ Rendben",
+        "broken": "🔧 Törött játék",
+        "closed": "⛔ Zárva"
+      },
+      "filters": {
+        "fence": "🚧 Bekerített",
+        "lit": "💡 Világított",
+        "wc": "♿ Akadálymentes"
+      }
+    },
+    "de": {
+      "tagline": "Spielplätze in der Nähe",
+      "singular": "Spielplatz",
+      "fields": {
+        "surface": "Bodenbelag",
+        "min_age": "Mindestalter",
+        "max_age": "Höchstalter",
+        "fenced": "Eingezäunt",
+        "lit": "Beleuchtet",
+        "wheelchair": "Rollstuhlzugang",
+        "opening_hours": "Öffnungszeiten",
+        "operator": "Betreiber"
+      },
+      "values": {
+        "yes": "ja",
+        "no": "nein",
+        "limited": "eingeschränkt",
+        "sand": "Sand",
+        "grass": "Gras",
+        "rubber": "Gummi",
+        "tartan": "Tartan",
+        "woodchips": "Holzschnitzel",
+        "gravel": "Kies",
+        "concrete": "Beton"
+      },
+      "reports": {
+        "ok": "✅ In Ordnung",
+        "broken": "🔧 Defektes Gerät",
+        "closed": "⛔ Gesperrt"
+      },
+      "filters": {
+        "fence": "🚧 Eingezäunt",
+        "lit": "💡 Beleuchtet",
+        "wc": "♿ Barrierefrei"
+      }
+    },
+    "fr": {
+      "tagline": "aires de jeux à proximité",
+      "singular": "Aire de jeux",
+      "fields": {
+        "surface": "Revêtement",
+        "min_age": "Âge minimum",
+        "max_age": "Âge maximum",
+        "fenced": "Clôturé",
+        "lit": "Éclairé",
+        "wheelchair": "Accès fauteuil",
+        "opening_hours": "Horaires",
+        "operator": "Exploitant"
+      },
+      "values": {
+        "yes": "oui",
+        "no": "non",
+        "limited": "partiel",
+        "sand": "sable",
+        "grass": "herbe",
+        "rubber": "caoutchouc",
+        "tartan": "tartan",
+        "woodchips": "copeaux de bois",
+        "gravel": "gravier",
+        "concrete": "béton"
+      },
+      "reports": {
+        "ok": "✅ En bon état",
+        "broken": "🔧 Jeu cassé",
+        "closed": "⛔ Fermé"
+      },
+      "filters": {
+        "fence": "🚧 Clôturé",
+        "lit": "💡 Éclairé",
+        "wc": "♿ Accessible"
+      }
+    }
+  },
+  "landing": {
+    "ro": {
+      "headline": "Unde ne jucăm azi?",
+      "lead": "Locuri de joacă din România, așa cum sunt marcate în OpenStreetMap, plus starea raportată de oameni.",
+      "cards": [
+        [
+          "🔧",
+          "Ceva stricat?",
+          "Raportează un echipament rupt sau un loc închis."
+        ],
+        [
+          "🗺️",
+          "Lângă tine",
+          "Găsești cel mai apropiat loc de joacă marcat pe hartă."
+        ]
+      ],
+      "faq": [
+        [
+          "Locurile sunt sigure?",
+          "Aplicația nu verifică siguranța. Uită-te la echipamente înainte de joacă."
+        ],
+        [
+          "Raportul ajunge la primărie?",
+          "Nu. Pentru reparații sesizează administratorul locului."
+        ]
+      ]
+    },
+    "en": {
+      "headline": "Where do we play today?",
+      "lead": "Playgrounds in Romania, as tagged in OpenStreetMap, plus their state as reported by people.",
+      "cards": [
+        [
+          "🔧",
+          "Something broken?",
+          "Report damaged equipment or a closed playground."
+        ],
+        [
+          "🗺️",
+          "Near you",
+          "Find the closest playground on the map."
+        ]
+      ],
+      "faq": [
+        [
+          "Are they safe?",
+          "The app does not check safety. Look at the equipment before playing."
+        ],
+        [
+          "Does a report reach the city hall?",
+          "No. For repairs, notify whoever runs the playground."
+        ]
+      ]
+    },
+    "hu": {
+      "headline": "Hol játsszunk ma?",
+      "lead": "Romániai játszóterek az OpenStreetMap jelölései szerint, a látogatók jelentéseivel.",
+      "cards": [
+        [
+          "🔧",
+          "Elromlott valami?",
+          "Jelentsd a törött játékot vagy a zárt játszóteret."
+        ],
+        [
+          "🗺️",
+          "A közeledben",
+          "Megtalálod a legközelebbi jelölt játszóteret."
+        ]
+      ],
+      "faq": [
+        [
+          "Biztonságosak?",
+          "Az alkalmazás nem ellenőrzi a biztonságot. Nézd meg a játékokat használat előtt."
+        ],
+        [
+          "Eljut a jelentés a hivatalhoz?",
+          "Nem. Javításért szólj az üzemeltetőnek."
+        ]
+      ]
+    },
+    "de": {
+      "headline": "Wo spielen wir heute?",
+      "lead": "Spielplätze in Rumänien laut OpenStreetMap, dazu gemeldete Zustände.",
+      "cards": [
+        [
+          "🔧",
+          "Etwas kaputt?",
+          "Defekte Geräte oder gesperrte Plätze melden."
+        ],
+        [
+          "🗺️",
+          "In deiner Nähe",
+          "Den nächsten eingetragenen Spielplatz finden."
+        ]
+      ],
+      "faq": [
+        [
+          "Sind sie sicher?",
+          "Die App prüft keine Sicherheit. Sieh dir die Geräte vorher an."
+        ],
+        [
+          "Erreicht die Meldung die Stadt?",
+          "Nein. Für Reparaturen den Betreiber informieren."
+        ]
+      ]
+    },
+    "fr": {
+      "headline": "Où jouer aujourd’hui ?",
+      "lead": "Aires de jeux en Roumanie selon OpenStreetMap, avec l’état signalé par les visiteurs.",
+      "cards": [
+        [
+          "🔧",
+          "Un jeu cassé ?",
+          "Signalez un équipement abîmé ou une aire fermée."
+        ],
+        [
+          "🗺️",
+          "Près de vous",
+          "Trouvez l’aire de jeux cartographiée la plus proche."
+        ]
+      ],
+      "faq": [
+        [
+          "Sont-elles sûres ?",
+          "L’application ne contrôle pas la sécurité. Vérifiez les jeux avant."
+        ],
+        [
+          "La mairie est-elle prévenue ?",
+          "Non. Pour réparer, prévenez le gestionnaire."
+        ]
+      ]
+    }
+  }
+}

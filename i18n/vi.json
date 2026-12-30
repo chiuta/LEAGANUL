@@ -1,0 +1,62 @@
+{
+ "tagline": "sân chơi gần đây",
+ "singular": "Sân chơi",
+ "fields": {
+  "surface": "Mặt sân",
+  "min_age": "Tuổi tối thiểu",
+  "max_age": "Tuổi tối đa",
+  "fenced": "Có rào",
+  "lit": "Có đèn",
+  "wheelchair": "Lối cho xe lăn",
+  "opening_hours": "Giờ mở cửa",
+  "operator": "Đơn vị vận hành"
+ },
+ "reports": {
+  "ok": "✅ Ổn",
+  "broken": "🔧 Thiết bị hỏng",
+  "closed": "⛔ Đã đóng"
+ },
+ "landing": {
+  "headline": "Hôm nay chơi ở đâu?",
+  "lead": "Sân chơi ở Romania, theo gắn thẻ trên OpenStreetMap, cùng tình trạng do người dân báo.",
+  "cards": [
+   [
+    "🔧",
+    "Có gì hỏng?",
+    "Báo thiết bị hư hoặc sân chơi đã đóng."
+   ],
+   [
+    "🗺️",
+    "Gần bạn",
+    "Tìm sân chơi gần nhất trên bản đồ."
+   ]
+  ],
+  "faq": [
+   [
+    "Chúng có an toàn không?",
+    "Ứng dụng không kiểm tra an toàn. Hãy xem thiết bị trước khi chơi."
+   ],
+   [
+    "Báo cáo có đến tòa thị chính không?",
+    "Không. Để được sửa, hãy báo đơn vị quản lý sân chơi."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "có",
+  "no": "không",
+  "limited": "hạn chế",
+  "sand": "cát",
+  "grass": "cỏ",
+  "rubber": "cao su",
+  "tartan": "tartan",
+  "woodchips": "dăm gỗ",
+  "gravel": "sỏi",
+  "concrete": "bê tông"
+ },
+ "filters": {
+  "fence": "🚧 Có rào",
+  "lit": "💡 Có đèn",
+  "wc": "♿ Dễ tiếp cận"
+ }
+}

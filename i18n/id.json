@@ -1,0 +1,62 @@
+{
+ "tagline": "taman bermain di dekat Anda",
+ "singular": "Taman bermain",
+ "fields": {
+  "surface": "Permukaan",
+  "min_age": "Usia minimum",
+  "max_age": "Usia maksimum",
+  "fenced": "Berpagar",
+  "lit": "Berpenerangan",
+  "wheelchair": "Akses kursi roda",
+  "opening_hours": "Jam buka",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ Baik",
+  "broken": "🔧 Alat rusak",
+  "closed": "⛔ Tutup"
+ },
+ "landing": {
+  "headline": "Main di mana hari ini?",
+  "lead": "Taman bermain di Rumania, sebagaimana ditandai di OpenStreetMap, plus kondisinya menurut laporan warga.",
+  "cards": [
+   [
+    "🔧",
+    "Ada yang rusak?",
+    "Laporkan alat rusak atau taman bermain yang tutup."
+   ],
+   [
+    "🗺️",
+    "Di dekat Anda",
+    "Temukan taman bermain terdekat di peta."
+   ]
+  ],
+  "faq": [
+   [
+    "Apakah aman?",
+    "Aplikasi tidak memeriksa keamanan. Periksa alatnya sebelum bermain."
+   ],
+   [
+    "Apakah laporan sampai ke pemerintah kota?",
+    "Tidak. Untuk perbaikan, beri tahu pengelola taman bermain."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ya",
+  "no": "tidak",
+  "limited": "terbatas",
+  "sand": "pasir",
+  "grass": "rumput",
+  "rubber": "karet",
+  "tartan": "tartan",
+  "woodchips": "serpihan kayu",
+  "gravel": "kerikil",
+  "concrete": "beton"
+ },
+ "filters": {
+  "fence": "🚧 Berpagar",
+  "lit": "💡 Berpenerangan",
+  "wc": "♿ Dapat diakses"
+ }
+}

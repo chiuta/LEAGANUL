@@ -1,0 +1,62 @@
+{
+ "tagline": "parcs infantils a prop",
+ "singular": "Parc infantil",
+ "fields": {
+  "surface": "Paviment",
+  "min_age": "Edat mínima",
+  "max_age": "Edat màxima",
+  "fenced": "Tancat amb reixa",
+  "lit": "Il·luminat",
+  "wheelchair": "Accés amb cadira de rodes",
+  "opening_hours": "Horari",
+  "operator": "Operador"
+ },
+ "reports": {
+  "ok": "✅ En ordre",
+  "broken": "🔧 Joc trencat",
+  "closed": "⛔ Tancat"
+ },
+ "landing": {
+  "headline": "On juguem avui?",
+  "lead": "Parcs infantils de Romania, tal com estan marcats a OpenStreetMap, i el seu estat segons la gent.",
+  "cards": [
+   [
+    "🔧",
+    "Hi ha res trencat?",
+    "Informeu d'un joc avariat o d'un parc tancat."
+   ],
+   [
+    "🗺️",
+    "A prop vostre",
+    "Trobeu al mapa el parc infantil més proper."
+   ]
+  ],
+  "faq": [
+   [
+    "Són segurs?",
+    "L'aplicació no en comprova la seguretat. Reviseu els jocs abans d'usar-los."
+   ],
+   [
+    "L'avís arriba a l'ajuntament?",
+    "No. Per demanar una reparació, aviseu el responsable del parc."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sí",
+  "no": "no",
+  "limited": "limitat",
+  "sand": "sorra",
+  "grass": "gespa",
+  "rubber": "cautxú",
+  "tartan": "tartan",
+  "woodchips": "estella de fusta",
+  "gravel": "grava",
+  "concrete": "formigó"
+ },
+ "filters": {
+  "fence": "🚧 Tancat amb reixa",
+  "lit": "💡 Il·luminat",
+  "wc": "♿ Accessible"
+ }
+}

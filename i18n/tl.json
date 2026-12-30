@@ -1,0 +1,62 @@
+{
+ "tagline": "mga palaruang malapit",
+ "singular": "Palaruan",
+ "fields": {
+  "surface": "Ibabaw ng lupa",
+  "min_age": "Pinakamababang edad",
+  "max_age": "Pinakamataas na edad",
+  "fenced": "May bakod",
+  "lit": "May ilaw",
+  "wheelchair": "Access sa wheelchair",
+  "opening_hours": "Oras",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ Maayos",
+  "broken": "🔧 Sirang kagamitan",
+  "closed": "⛔ Sarado"
+ },
+ "landing": {
+  "headline": "Saan tayo maglalaro ngayon?",
+  "lead": "Mga palaruan sa Romania, ayon sa pagkaka-tag sa OpenStreetMap, at ang kalagayan nila ayon sa ulat ng mga tao.",
+  "cards": [
+   [
+    "🔧",
+    "May sira?",
+    "Iulat ang sirang kagamitan o saradong palaruan."
+   ],
+   [
+    "🗺️",
+    "Malapit sa iyo",
+    "Hanapin sa mapa ang pinakamalapit na palaruan."
+   ]
+  ],
+  "faq": [
+   [
+    "Ligtas ba ang mga ito?",
+    "Hindi sinusuri ng app ang kaligtasan. Tingnan ang kagamitan bago maglaro."
+   ],
+   [
+    "Umaabot ba sa munisipyo ang ulat?",
+    "Hindi. Para sa pagkukumpuni, abisuhan ang namamahala ng palaruan."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "oo",
+  "no": "hindi",
+  "limited": "limitado",
+  "sand": "buhangin",
+  "grass": "damo",
+  "rubber": "goma",
+  "tartan": "tartan",
+  "woodchips": "pinagkayasang kahoy",
+  "gravel": "graba",
+  "concrete": "kongkreto"
+ },
+ "filters": {
+  "fence": "🚧 May bakod",
+  "lit": "💡 May ilaw",
+  "wc": "♿ Accessible"
+ }
+}

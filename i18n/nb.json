@@ -1,0 +1,62 @@
+{
+ "tagline": "lekeplasser i nærheten",
+ "singular": "Lekeplass",
+ "fields": {
+  "surface": "Underlag",
+  "min_age": "Minstealder",
+  "max_age": "Aldersgrense oppad",
+  "fenced": "Inngjerdet",
+  "lit": "Belyst",
+  "wheelchair": "Rullestoltilgang",
+  "opening_hours": "Åpningstider",
+  "operator": "Operatør"
+ },
+ "reports": {
+  "ok": "✅ I orden",
+  "broken": "🔧 Ødelagt utstyr",
+  "closed": "⛔ Stengt"
+ },
+ "landing": {
+  "headline": "Hvor skal vi leke i dag?",
+  "lead": "Lekeplasser i Romania, slik de er merket i OpenStreetMap, pluss tilstanden slik folk har rapportert den.",
+  "cards": [
+   [
+    "🔧",
+    "Er noe ødelagt?",
+    "Meld fra om skadet utstyr eller en stengt lekeplass."
+   ],
+   [
+    "🗺️",
+    "Nær deg",
+    "Finn den nærmeste lekeplassen på kartet."
+   ]
+  ],
+  "faq": [
+   [
+    "Er de trygge?",
+    "Appen kontrollerer ikke sikkerheten. Se over utstyret før lek."
+   ],
+   [
+    "Når en rapport fram til kommunen?",
+    "Nei. For reparasjoner må du varsle den som driver lekeplassen."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nei",
+  "limited": "begrenset",
+  "sand": "sand",
+  "grass": "gress",
+  "rubber": "gummi",
+  "tartan": "tartan",
+  "woodchips": "treflis",
+  "gravel": "grus",
+  "concrete": "betong"
+ },
+ "filters": {
+  "fence": "🚧 Inngjerdet",
+  "lit": "💡 Belyst",
+  "wc": "♿ Tilgjengelig"
+ }
+}

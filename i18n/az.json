@@ -1,0 +1,62 @@
+{
+ "tagline": "yaxınlıqdakı uşaq meydançaları",
+ "singular": "Uşaq meydançası",
+ "fields": {
+  "surface": "Örtük səthi",
+  "min_age": "Minimum yaş",
+  "max_age": "Maksimum yaş",
+  "fenced": "Hasarlanıb",
+  "lit": "İşıqlandırılıb",
+  "wheelchair": "Əlil arabası ilə giriş",
+  "opening_hours": "İş saatları",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ Qaydasındadır",
+  "broken": "🔧 Sınıq avadanlıq",
+  "closed": "⛔ Bağlıdır"
+ },
+ "landing": {
+  "headline": "Bu gün harada oynayırıq?",
+  "lead": "Rumıniyada OpenStreetMap-də qeyd edildiyi kimi uşaq meydançaları və insanların bildirdiyi vəziyyəti.",
+  "cards": [
+   [
+    "🔧",
+    "Nəsə sınıb?",
+    "Zədələnmiş avadanlıq və ya bağlı meydança barədə bildirin."
+   ],
+   [
+    "🗺️",
+    "Yaxınlığınızda",
+    "Xəritədə ən yaxın uşaq meydançasını tapın."
+   ]
+  ],
+  "faq": [
+   [
+    "Onlar təhlükəsizdirmi?",
+    "Tətbiq təhlükəsizliyi yoxlamır. Oynamazdan əvvəl avadanlığa baxın."
+   ],
+   [
+    "Bildiriş bələdiyyəyə çatırmı?",
+    "Xeyr. Təmir üçün meydançaya cavabdeh olana xəbər verin."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bəli",
+  "no": "xeyr",
+  "limited": "məhdud",
+  "sand": "qum",
+  "grass": "ot",
+  "rubber": "rezin",
+  "tartan": "tartan",
+  "woodchips": "ağac qırıntıları",
+  "gravel": "çınqıl",
+  "concrete": "beton"
+ },
+ "filters": {
+  "fence": "🚧 Hasarlanıb",
+  "lit": "💡 İşıqlandırılıb",
+  "wc": "♿ Əlçatan"
+ }
+}

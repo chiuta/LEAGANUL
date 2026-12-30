@@ -1,0 +1,62 @@
+{
+ "tagline": "àwọn pápá ìṣeré ọmọdé nítòsí",
+ "singular": "Pápá ìṣeré ọmọdé",
+ "fields": {
+  "surface": "Ojú ilẹ̀",
+  "min_age": "Ọjọ́-orí tó kéré jù",
+  "max_age": "Ọjọ́-orí tó pọ̀ jù",
+  "fenced": "Ó ní ọgbà",
+  "lit": "Ó ní iná",
+  "wheelchair": "Ìwọlé fún kẹ̀kẹ́ arọ",
+  "opening_hours": "Àwọn wákàtí",
+  "operator": "Olùṣàkóso"
+ },
+ "reports": {
+  "ok": "✅ Ó dára",
+  "broken": "🔧 Ohun ìṣeré bàjẹ́",
+  "closed": "⛔ Ó ti pa"
+ },
+ "landing": {
+  "headline": "Níbo ni a ó ti ṣeré lónìí?",
+  "lead": "Àwọn pápá ìṣeré ọmọdé ní Romania, gẹ́gẹ́ bí a ṣe sàmì sí wọn nínú OpenStreetMap, pẹ̀lú ipò wọn gẹ́gẹ́ bí àwọn ènìyàn ṣe jábọ̀.",
+  "cards": [
+   [
+    "🔧",
+    "Nǹkan bàjẹ́?",
+    "Jábọ̀ ohun ìṣeré tó bàjẹ́ tàbí pápá ìṣeré tó ti pa."
+   ],
+   [
+    "🗺️",
+    "Nítòsí rẹ",
+    "Wá pápá ìṣeré tó súnmọ́ jù lórí máàpù."
+   ]
+  ],
+  "faq": [
+   [
+    "Ṣé wọ́n wà láìléwu?",
+    "Áàpù náà kì í ṣàyẹ̀wò ààbò. Wo àwọn ohun ìṣeré kí ẹ tó ṣeré."
+   ],
+   [
+    "Ṣé ìjábọ̀ máa ń dé gbọ̀ngàn ìlú?",
+    "Rárá. Fún àtúnṣe, sọ fún ẹni tó ń ṣàkóso pápá ìṣeré náà."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bẹ́ẹ̀ni",
+  "no": "rárá",
+  "limited": "ó ní ààlà",
+  "sand": "iyanrìn",
+  "grass": "koríko",
+  "rubber": "rọ́bà",
+  "tartan": "tartan",
+  "woodchips": "àjẹkù igi",
+  "gravel": "òkúta wẹ́wẹ́",
+  "concrete": "kọ́ǹkéré"
+ },
+ "filters": {
+  "fence": "🚧 Ó ní ọgbà",
+  "lit": "💡 Ó ní iná",
+  "wc": "♿ Ó ṣeé dé"
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "tagline": "qadên lîstikê yên nêzîk",
+ "singular": "Qada lîstikê",
+ "fields": {
+  "surface": "Rûyê erdê",
+  "min_age": "Temenê kêmtirîn",
+  "max_age": "Temenê herî mezin",
+  "fenced": "Dorpêçkirî",
+  "lit": "Ronîkirî",
+  "wheelchair": "Gihîştina bi kursiya bi teker",
+  "opening_hours": "Demjimêr",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ Baş e",
+  "broken": "🔧 Amûrên şikestî",
+  "closed": "⛔ Girtî"
+ },
+ "landing": {
+  "headline": "Îro em li ku bilîzin?",
+  "lead": "Qadên lîstikê yên li Romanyayê, wek ku di OpenStreetMap de hatine nîşankirin, û rewşa wan li gorî ragihandinên mirovan.",
+  "cards": [
+   [
+    "🔧",
+    "Tiştek şikestiye?",
+    "Amûrên xerabûyî an qadeke lîstikê ya girtî ragihîne."
+   ],
+   [
+    "🗺️",
+    "Nêzîkî te",
+    "Qada lîstikê ya herî nêzîk li ser nexşeyê bibîne."
+   ]
+  ],
+  "faq": [
+   [
+    "Ewle ne?",
+    "Sepan ewlehiyê kontrol nake. Berî lîstikê li amûran binêre."
+   ],
+   [
+    "Ragihandin digihîje şaredariyê?",
+    "Na. Ji bo tamîrê, kesê ku qada lîstikê birêve dibe agahdar bike."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "erê",
+  "no": "na",
+  "limited": "sînordar",
+  "sand": "qûm",
+  "grass": "çîmen",
+  "rubber": "lastîk",
+  "tartan": "tartan",
+  "woodchips": "perçeyên dar",
+  "gravel": "xîç",
+  "concrete": "beton"
+ },
+ "filters": {
+  "fence": "🚧 Dorpêçkirî",
+  "lit": "💡 Ronîkirî",
+  "wc": "♿ Gihîştbar"
+ }
+}

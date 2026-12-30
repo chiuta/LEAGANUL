@@ -1,0 +1,62 @@
+{
+ "tagline": "igrališta u blizini",
+ "singular": "Igralište",
+ "fields": {
+  "surface": "Podloga",
+  "min_age": "Najmanji uzrast",
+  "max_age": "Najveći uzrast",
+  "fenced": "Ograđeno",
+  "lit": "Osvijetljeno",
+  "wheelchair": "Pristup za invalidska kolica",
+  "opening_hours": "Radno vrijeme",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ U redu",
+  "broken": "🔧 Pokvarena oprema",
+  "closed": "⛔ Zatvoreno"
+ },
+ "landing": {
+  "headline": "Gdje se danas igramo?",
+  "lead": "Igrališta u Rumuniji, kako su označena u OpenStreetMap, uz njihovo stanje prema prijavama građana.",
+  "cards": [
+   [
+    "🔧",
+    "Nešto pokvareno?",
+    "Prijavite oštećenu opremu ili zatvoreno igralište."
+   ],
+   [
+    "🗺️",
+    "U vašoj blizini",
+    "Pronađite najbliže igralište na karti."
+   ]
+  ],
+  "faq": [
+   [
+    "Da li su sigurna?",
+    "Aplikacija ne provjerava sigurnost. Pregledajte opremu prije igre."
+   ],
+   [
+    "Da li prijava stiže do gradske uprave?",
+    "Ne. Za popravke obavijestite onoga ko upravlja igralištem."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "ograničeno",
+  "sand": "pijesak",
+  "grass": "trava",
+  "rubber": "guma",
+  "tartan": "tartan",
+  "woodchips": "drvna sječka",
+  "gravel": "šljunak",
+  "concrete": "beton"
+ },
+ "filters": {
+  "fence": "🚧 Ograđeno",
+  "lit": "💡 Osvijetljeno",
+  "wc": "♿ Pristupačno"
+ }
+}

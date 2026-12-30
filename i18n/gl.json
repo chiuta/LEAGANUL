@@ -1,0 +1,62 @@
+{
+ "tagline": "parques infantís preto",
+ "singular": "Parque infantil",
+ "fields": {
+  "surface": "Pavimento",
+  "min_age": "Idade mínima",
+  "max_age": "Idade máxima",
+  "fenced": "Valado",
+  "lit": "Iluminado",
+  "wheelchair": "Acceso en cadeira de rodas",
+  "opening_hours": "Horario",
+  "operator": "Operador"
+ },
+ "reports": {
+  "ok": "✅ Ben",
+  "broken": "🔧 Aparellos rotos",
+  "closed": "⛔ Pechado"
+ },
+ "landing": {
+  "headline": "Onde xogamos hoxe?",
+  "lead": "Parques infantís de Romanía, segundo están etiquetados en OpenStreetMap, máis o seu estado segundo os avisos da xente.",
+  "cards": [
+   [
+    "🔧",
+    "Hai algo roto?",
+    "Comunica aparellos danados ou un parque infantil pechado."
+   ],
+   [
+    "🗺️",
+    "Preto de ti",
+    "Atopa no mapa o parque infantil máis próximo."
+   ]
+  ],
+  "faq": [
+   [
+    "Son seguros?",
+    "A aplicación non comproba a seguridade. Revisa os aparellos antes de xogar."
+   ],
+   [
+    "Chega o aviso ao concello?",
+    "Non. Para as reparacións, avisa a quen xestiona o parque infantil."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "si",
+  "no": "non",
+  "limited": "limitado",
+  "sand": "area",
+  "grass": "herba",
+  "rubber": "caucho",
+  "tartan": "tartán",
+  "woodchips": "labras de madeira",
+  "gravel": "grava",
+  "concrete": "formigón"
+ },
+ "filters": {
+  "fence": "🚧 Valado",
+  "lit": "💡 Iluminado",
+  "wc": "♿ Accesible"
+ }
+}

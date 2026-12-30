@@ -1,0 +1,62 @@
+{
+ "tagline": "yaqindagi bolalar maydonchalari",
+ "singular": "Bolalar maydonchasi",
+ "fields": {
+  "surface": "Qoplama",
+  "min_age": "Eng kichik yosh",
+  "max_age": "Eng katta yosh",
+  "fenced": "Panjara bilan oʻralgan",
+  "lit": "Yoritilgan",
+  "wheelchair": "Nogironlar aravachasida kirish",
+  "opening_hours": "Ish vaqti",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ Yaxshi",
+  "broken": "🔧 Jihozlar buzilgan",
+  "closed": "⛔ Yopiq"
+ },
+ "landing": {
+  "headline": "Bugun qayerda oʻynaymiz?",
+  "lead": "Ruminiyadagi bolalar maydonchalari, OpenStreetMapʼda belgilangani boʻyicha, hamda odamlar xabar qilgan holati.",
+  "cards": [
+   [
+    "🔧",
+    "Biror narsa buzilganmi?",
+    "Shikastlangan jihoz yoki yopiq maydoncha haqida xabar bering."
+   ],
+   [
+    "🗺️",
+    "Yaqiningizda",
+    "Eng yaqin maydonchani xaritadan toping."
+   ]
+  ],
+  "faq": [
+   [
+    "Ular xavfsizmi?",
+    "Ilova xavfsizlikni tekshirmaydi. Oʻynashdan oldin jihozlarni koʻzdan kechiring."
+   ],
+   [
+    "Xabar hokimlikka yetib boradimi?",
+    "Yoʻq. Taʼmirlash uchun maydonchaga masʼul tashkilotga xabar bering."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ha",
+  "no": "yoʻq",
+  "limited": "cheklangan",
+  "sand": "qum",
+  "grass": "maysa",
+  "rubber": "rezina",
+  "tartan": "tartan",
+  "woodchips": "yogʻoch qipigʻi",
+  "gravel": "shagʻal",
+  "concrete": "beton"
+ },
+ "filters": {
+  "fence": "🚧 Panjarali",
+  "lit": "💡 Yoritilgan",
+  "wc": "♿ Qulay kirish"
+ }
+}

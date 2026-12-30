@@ -1,0 +1,62 @@
+{
+ "tagline": "izinkundla zokudlala eziseduze",
+ "singular": "Inkundla yokudlala",
+ "fields": {
+  "surface": "Uhlobo lomhlabathi",
+  "min_age": "Iminyaka encane kakhulu",
+  "max_age": "Iminyaka enkulu kakhulu",
+  "fenced": "Ibiyelwe",
+  "lit": "Inezibani",
+  "wheelchair": "Ukufinyeleleka ngesihlalo sabakhubazekile",
+  "opening_hours": "Amahora",
+  "operator": "Umsebenzisi ophethe"
+ },
+ "reports": {
+  "ok": "✅ Kulungile",
+  "broken": "🔧 Izinto zokudlala eziphukile",
+  "closed": "⛔ Kuvaliwe"
+ },
+ "landing": {
+  "headline": "Sidlalaphi namuhla?",
+  "lead": "Izinkundla zokudlala eRomania, njengoba zimakiwe ku-OpenStreetMap, kanye nesimo sazo njengoba sibikwe abantu.",
+  "cards": [
+   [
+    "🔧",
+    "Kukhona okuphukile?",
+    "Bika izinto zokudlala ezilimele noma inkundla yokudlala evaliwe."
+   ],
+   [
+    "🗺️",
+    "Eduze nawe",
+    "Thola inkundla yokudlala eseduze kakhulu emephini."
+   ]
+  ],
+  "faq": [
+   [
+    "Ingabe ziphephile?",
+    "I-app ayikuhloli ukuphepha. Bheka izinto zokudlala ngaphambi kokudlala."
+   ],
+   [
+    "Ingabe umbiko uyafika ehhovisi likamasipala?",
+    "Cha. Ukuze kulungiswe, azisa lowo ophethe inkundla yokudlala."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "yebo",
+  "no": "cha",
+  "limited": "kulinganiselwe",
+  "sand": "isihlabathi",
+  "grass": "utshani",
+  "rubber": "irabha",
+  "tartan": "i-tartan",
+  "woodchips": "izingcezu zokhuni",
+  "gravel": "uhlalwane",
+  "concrete": "ukhonkolo"
+ },
+ "filters": {
+  "fence": "🚧 Ibiyelwe",
+  "lit": "💡 Inezibani",
+  "wc": "♿ Iyafinyeleleka"
+ }
+}

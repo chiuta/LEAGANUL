@@ -1,0 +1,62 @@
+{
+ "tagline": "leikvellir í nágrenninu",
+ "singular": "Leikvöllur",
+ "fields": {
+  "surface": "Undirlag",
+  "min_age": "Lágmarksaldur",
+  "max_age": "Hámarksaldur",
+  "fenced": "Afgirt",
+  "lit": "Upplýst",
+  "wheelchair": "Hjólastólaaðgengi",
+  "opening_hours": "Opnunartími",
+  "operator": "Rekstraraðili"
+ },
+ "reports": {
+  "ok": "✅ Í lagi",
+  "broken": "🔧 Biluð leiktæki",
+  "closed": "⛔ Lokað"
+ },
+ "landing": {
+  "headline": "Hvar leikum við okkur í dag?",
+  "lead": "Leikvellir í Rúmeníu, eins og þeir eru merktir í OpenStreetMap, ásamt ástandi þeirra samkvæmt tilkynningum fólks.",
+  "cards": [
+   [
+    "🔧",
+    "Er eitthvað bilað?",
+    "Tilkynntu skemmd leiktæki eða lokaðan leikvöll."
+   ],
+   [
+    "🗺️",
+    "Nálægt þér",
+    "Finndu næsta leikvöll á kortinu."
+   ]
+  ],
+  "faq": [
+   [
+    "Eru þeir öruggir?",
+    "Appið kannar ekki öryggi. Skoðaðu leiktækin áður en leikið er."
+   ],
+   [
+    "Berst tilkynning til bæjaryfirvalda?",
+    "Nei. Vegna viðgerða skaltu láta rekstraraðila leikvallarins vita."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "já",
+  "no": "nei",
+  "limited": "takmarkað",
+  "sand": "sandur",
+  "grass": "gras",
+  "rubber": "gúmmí",
+  "tartan": "tartan",
+  "woodchips": "viðarkurl",
+  "gravel": "möl",
+  "concrete": "steypa"
+ },
+ "filters": {
+  "fence": "🚧 Afgirt",
+  "lit": "💡 Upplýst",
+  "wc": "♿ Aðgengilegt"
+ }
+}

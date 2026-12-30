@@ -1,0 +1,62 @@
+{
+ "tagline": "Spillplazen an der Géigend",
+ "singular": "Spillplaz",
+ "fields": {
+  "surface": "Buedembelag",
+  "min_age": "Mindestalter",
+  "max_age": "Héchstalter",
+  "fenced": "Agezaunt",
+  "lit": "Beliicht",
+  "wheelchair": "Zougang mam Rollstull",
+  "opening_hours": "Ëffnungszäiten",
+  "operator": "Bedreiwer"
+ },
+ "reports": {
+  "ok": "✅ An der Rei",
+  "broken": "🔧 Futtis Spillgeräter",
+  "closed": "⛔ Zou"
+ },
+ "landing": {
+  "headline": "Wou spille mer haut?",
+  "lead": "Spillplazen a Rumänien, wéi an OpenStreetMap agedroen, plus hiren Zoustand, wéi d'Leit e gemellt hunn.",
+  "cards": [
+   [
+    "🔧",
+    "Eppes futti?",
+    "Mellt beschiedegt Spillgeräter oder eng zou Spillplaz."
+   ],
+   [
+    "🗺️",
+    "An Ärer Géigend",
+    "Fannt déi noost Spillplaz op der Kaart."
+   ]
+  ],
+  "faq": [
+   [
+    "Si se sécher?",
+    "D'App kontrolléiert d'Sécherheet net. Kuckt Iech d'Geräter un, ier Dir spillt."
+   ],
+   [
+    "Kënnt eng Meldung op der Gemeng un?",
+    "Nee. Fir Reparature sot deem Bescheed, deen d'Spillplaz bedreift."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jo",
+  "no": "nee",
+  "limited": "limitéiert",
+  "sand": "Sand",
+  "grass": "Gras",
+  "rubber": "Gummi",
+  "tartan": "Tartan",
+  "woodchips": "Holzschnëtzelen",
+  "gravel": "Gravier",
+  "concrete": "Bëtong"
+ },
+ "filters": {
+  "fence": "🚧 Agezaunt",
+  "lit": "💡 Beliicht",
+  "wc": "♿ Zougänglech"
+ }
+}

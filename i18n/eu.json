@@ -1,0 +1,62 @@
+{
+ "tagline": "inguruko haur-parkeak",
+ "singular": "Haur-parkea",
+ "fields": {
+  "surface": "Zoladura",
+  "min_age": "Gutxieneko adina",
+  "max_age": "Gehieneko adina",
+  "fenced": "Hesitua",
+  "lit": "Argiztatua",
+  "wheelchair": "Gurpil-aulkiarentzako sarbidea",
+  "opening_hours": "Ordutegia",
+  "operator": "Operadorea"
+ },
+ "reports": {
+  "ok": "✅ Ondo",
+  "broken": "🔧 Jolas-tresnak hautsita",
+  "closed": "⛔ Itxita"
+ },
+ "landing": {
+  "headline": "Non jolastuko dugu gaur?",
+  "lead": "Errumaniako haur-parkeak, OpenStreetMap-en etiketatutakoak, gehi jendeak jakinarazitako egoera.",
+  "cards": [
+   [
+    "🔧",
+    "Zerbait hautsita?",
+    "Jakinarazi hondatutako jolas-tresna bat edo itxitako haur-parke bat."
+   ],
+   [
+    "🗺️",
+    "Zure inguruan",
+    "Bilatu haur-parke hurbilena mapan."
+   ]
+  ],
+  "faq": [
+   [
+    "Seguruak dira?",
+    "Aplikazioak ez du segurtasuna egiaztatzen. Begiratu jolas-tresnei jolastu aurretik."
+   ],
+   [
+    "Jakinarazpen bat udaletxera iristen da?",
+    "Ez. Konponketetarako, jakinarazi haur-parkea kudeatzen duenari."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bai",
+  "no": "ez",
+  "limited": "mugatua",
+  "sand": "harea",
+  "grass": "belarra",
+  "rubber": "kautxua",
+  "tartan": "tartana",
+  "woodchips": "egur-txirbilak",
+  "gravel": "legarra",
+  "concrete": "hormigoia"
+ },
+ "filters": {
+  "fence": "🚧 Hesitua",
+  "lit": "💡 Argiztatua",
+  "wc": "♿ Irisgarria"
+ }
+}

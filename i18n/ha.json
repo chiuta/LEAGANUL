@@ -1,0 +1,62 @@
+{
+ "tagline": "filayen wasa kusa",
+ "singular": "Filin wasan yara",
+ "fields": {
+  "surface": "Shimfiɗar ƙasa",
+  "min_age": "Mafi ƙarancin shekaru",
+  "max_age": "Mafi yawan shekaru",
+  "fenced": "Mai shinge",
+  "lit": "Mai haske",
+  "wheelchair": "Shigar keken guragu",
+  "opening_hours": "Lokutan aiki",
+  "operator": "Mai gudanarwa"
+ },
+ "reports": {
+  "ok": "✅ Lafiya",
+  "broken": "🔧 Kayan wasa sun lalace",
+  "closed": "⛔ A rufe"
+ },
+ "landing": {
+  "headline": "A ina za mu yi wasa yau?",
+  "lead": "Filayen wasa a Romania, kamar yadda aka yi musu alama a OpenStreetMap, tare da yanayinsu da mutane suka ruwaito.",
+  "cards": [
+   [
+    "🔧",
+    "Wani abu ya lalace?",
+    "Ba da rahoton kayan wasa da suka lalace ko filin wasa da aka rufe."
+   ],
+   [
+    "🗺️",
+    "Kusa da kai",
+    "Nemo filin wasa mafi kusa a taswira."
+   ]
+  ],
+  "faq": [
+   [
+    "Suna da aminci?",
+    "Manhajar ba ta bincika aminci. Duba kayan wasan kafin a yi wasa."
+   ],
+   [
+    "Rahoto yana kaiwa ofishin gari?",
+    "A'a. Don gyara, sanar da mai kula da filin wasan."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "eh",
+  "no": "a'a",
+  "limited": "mai iyaka",
+  "sand": "yashi",
+  "grass": "ciyawa",
+  "rubber": "roba",
+  "tartan": "tartan",
+  "woodchips": "ɓarɓashin itace",
+  "gravel": "tsakuwa",
+  "concrete": "kankare"
+ },
+ "filters": {
+  "fence": "🚧 Mai shinge",
+  "lit": "💡 Mai haske",
+  "wc": "♿ Ana iya shiga"
+ }
+}

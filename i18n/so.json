@@ -1,0 +1,62 @@
+{
+ "tagline": "garoomada carruurta ee dhow",
+ "singular": "Garoonka carruurta",
+ "fields": {
+  "surface": "Dusha dhulka",
+  "min_age": "Da'da ugu yar",
+  "max_age": "Da'da ugu weyn",
+  "fenced": "Wuu ooddan yahay",
+  "lit": "Wuu iftiimsan yahay",
+  "wheelchair": "Gelitaanka kursiga curyaanka",
+  "opening_hours": "Saacadaha",
+  "operator": "Hawlwadeenka"
+ },
+ "reports": {
+  "ok": "✅ Waa fiican yahay",
+  "broken": "🔧 Qalab jaban",
+  "closed": "⛔ Wuu xiran yahay"
+ },
+ "landing": {
+  "headline": "Xaggee maanta ku ciyaarnaa?",
+  "lead": "Garoomada carruurta ee Romania, sida ay ugu calaamadsan yihiin OpenStreetMap, iyo xaaladdooda sida dadku soo sheegeen.",
+  "cards": [
+   [
+    "🔧",
+    "Wax ma jaban yihiin?",
+    "Soo sheeg qalab dhaawacan ama garoon xiran."
+   ],
+   [
+    "🗺️",
+    "Agagaarkaaga",
+    "Ka hel garoonka ugu dhow khariidadda."
+   ]
+  ],
+  "faq": [
+   [
+    "Ma ammaan baa?",
+    "App-ku ma hubiyo badqabka. Qalabka eeg intaan lagu ciyaarin."
+   ],
+   [
+    "Warbixintu ma gaadhaa xarunta degmada?",
+    "Maya. Dayactirka, ogeysii cidda maamusha garoonka."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "haa",
+  "no": "maya",
+  "limited": "xaddidan",
+  "sand": "ciid",
+  "grass": "cows",
+  "rubber": "cinjir",
+  "tartan": "tartan",
+  "woodchips": "jajabka qoryaha",
+  "gravel": "quruurux",
+  "concrete": "shubka"
+ },
+ "filters": {
+  "fence": "🚧 Ooddan",
+  "lit": "💡 Iftiimsan",
+  "wc": "♿ Waa la geli karaa"
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "tagline": "meysydd chwarae gerllaw",
+ "singular": "Maes chwarae",
+ "fields": {
+  "surface": "Arwyneb",
+  "min_age": "Oedran isaf",
+  "max_age": "Oedran uchaf",
+  "fenced": "Wedi'i ffensio",
+  "lit": "Wedi'i oleuo",
+  "wheelchair": "Mynediad i gadair olwyn",
+  "opening_hours": "Oriau",
+  "operator": "Gweithredwr"
+ },
+ "reports": {
+  "ok": "✅ Iawn",
+  "broken": "🔧 Offer wedi torri",
+  "closed": "⛔ Ar gau"
+ },
+ "landing": {
+  "headline": "Ble awn ni i chwarae heddiw?",
+  "lead": "Meysydd chwarae yn Rwmania, fel y'u tagiwyd yn OpenStreetMap, ynghyd â'u cyflwr fel yr adroddwyd gan bobl.",
+  "cards": [
+   [
+    "🔧",
+    "Rhywbeth wedi torri?",
+    "Rhowch wybod am offer wedi'i ddifrodi neu faes chwarae ar gau."
+   ],
+   [
+    "🗺️",
+    "Yn eich ymyl",
+    "Dewch o hyd i'r maes chwarae agosaf ar y map."
+   ]
+  ],
+  "faq": [
+   [
+    "Ydyn nhw'n ddiogel?",
+    "Nid yw'r ap yn gwirio diogelwch. Edrychwch ar yr offer cyn chwarae."
+   ],
+   [
+    "Ydy adroddiad yn cyrraedd neuadd y dref?",
+    "Nac ydy. Ar gyfer atgyweiriadau, rhowch wybod i bwy bynnag sy'n rhedeg y maes chwarae."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ie",
+  "no": "na",
+  "limited": "cyfyngedig",
+  "sand": "tywod",
+  "grass": "glaswellt",
+  "rubber": "rwber",
+  "tartan": "tartan",
+  "woodchips": "sglodion pren",
+  "gravel": "graean",
+  "concrete": "concrit"
+ },
+ "filters": {
+  "fence": "🚧 Wedi'i ffensio",
+  "lit": "💡 Wedi'i oleuo",
+  "wc": "♿ Hygyrch"
+ }
+}

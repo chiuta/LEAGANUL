@@ -1,0 +1,62 @@
+{
+ "tagline": "viwanja vya michezo vya watoto karibu",
+ "singular": "Uwanja wa michezo",
+ "fields": {
+  "surface": "Sakafu",
+  "min_age": "Umri wa chini",
+  "max_age": "Umri wa juu",
+  "fenced": "Pana uzio",
+  "lit": "Una taa",
+  "wheelchair": "Ufikiaji wa kiti cha magurudumu",
+  "opening_hours": "Saa za kazi",
+  "operator": "Mwendeshaji"
+ },
+ "reports": {
+  "ok": "✅ Sawa",
+  "broken": "🔧 Kifaa kimevunjika",
+  "closed": "⛔ Imefungwa"
+ },
+ "landing": {
+  "headline": "Tucheze wapi leo?",
+  "lead": "Viwanja vya michezo nchini Romania, kama vilivyowekwa katika OpenStreetMap, na hali yake kama watu walivyoripoti.",
+  "cards": [
+   [
+    "🔧",
+    "Kuna kilichovunjika?",
+    "Ripoti kifaa kilichoharibika au uwanja uliofungwa."
+   ],
+   [
+    "🗺️",
+    "Karibu nawe",
+    "Tafuta uwanja wa michezo ulio karibu kwenye ramani."
+   ]
+  ],
+  "faq": [
+   [
+    "Je, ni salama?",
+    "Programu haikagui usalama. Angalia vifaa kabla ya kucheza."
+   ],
+   [
+    "Je, ripoti inafika manispaa?",
+    "Hapana. Kwa matengenezo, mjulishe anayesimamia uwanja."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ndiyo",
+  "no": "hapana",
+  "limited": "kwa kiasi",
+  "sand": "mchanga",
+  "grass": "nyasi",
+  "rubber": "mpira",
+  "tartan": "tartan",
+  "woodchips": "vipande vya mbao",
+  "gravel": "kokoto",
+  "concrete": "zege"
+ },
+ "filters": {
+  "fence": "🚧 Pana uzio",
+  "lit": "💡 Pana taa",
+  "wc": "♿ Inafikika"
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "tagline": "speeltuinen in de buurt",
+ "singular": "Speeltuin",
+ "fields": {
+  "surface": "Ondergrond",
+  "min_age": "Minimumleeftijd",
+  "max_age": "Maximumleeftijd",
+  "fenced": "Omheind",
+  "lit": "Verlicht",
+  "wheelchair": "Rolstoeltoegang",
+  "opening_hours": "Openingstijden",
+  "operator": "Exploitant"
+ },
+ "reports": {
+  "ok": "✅ In orde",
+  "broken": "🔧 Kapotte toestellen",
+  "closed": "⛔ Gesloten"
+ },
+ "landing": {
+  "headline": "Waar spelen we vandaag?",
+  "lead": "Speeltuinen in Roemenië uit OpenStreetMap, plus de toestand die mensen melden.",
+  "cards": [
+   [
+    "🔧",
+    "Is er iets kapot?",
+    "Meld beschadigde toestellen of een gesloten speeltuin."
+   ],
+   [
+    "🗺️",
+    "Bij jou in de buurt",
+    "Vind de dichtstbijzijnde speeltuin op de kaart."
+   ]
+  ],
+  "faq": [
+   [
+    "Zijn ze veilig?",
+    "De app controleert de veiligheid niet. Bekijk de toestellen voor het spelen."
+   ],
+   [
+    "Komt een melding bij de gemeente?",
+    "Nee. Meld reparaties bij de beheerder van de speeltuin."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nee",
+  "limited": "beperkt",
+  "sand": "zand",
+  "grass": "gras",
+  "rubber": "rubber",
+  "tartan": "tartan",
+  "woodchips": "houtsnippers",
+  "gravel": "grind",
+  "concrete": "beton"
+ },
+ "filters": {
+  "fence": "🚧 Omheind",
+  "lit": "💡 Verlicht",
+  "wc": "♿ Toegankelijk"
+ }
+}

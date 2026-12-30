@@ -1,0 +1,62 @@
+{
+ "tagline": "leikkipuistot lähellä",
+ "singular": "Leikkipuisto",
+ "fields": {
+  "surface": "Alusta",
+  "min_age": "Alaikäraja",
+  "max_age": "Yläikäraja",
+  "fenced": "Aidattu",
+  "lit": "Valaistu",
+  "wheelchair": "Esteetön pyörätuolilla",
+  "opening_hours": "Aukioloajat",
+  "operator": "Ylläpitäjä"
+ },
+ "reports": {
+  "ok": "✅ Kunnossa",
+  "broken": "🔧 Rikkinäisiä välineitä",
+  "closed": "⛔ Suljettu"
+ },
+ "landing": {
+  "headline": "Missä leikitään tänään?",
+  "lead": "Romanian leikkipuistot OpenStreetMapin mukaan sekä ihmisten ilmoittama kunto.",
+  "cards": [
+   [
+    "🔧",
+    "Onko jotain rikki?",
+    "Ilmoita vaurioituneesta välineestä tai suljetusta leikkipuistosta."
+   ],
+   [
+    "🗺️",
+    "Lähelläsi",
+    "Löydä lähin leikkipuisto kartalta."
+   ]
+  ],
+  "faq": [
+   [
+    "Ovatko ne turvallisia?",
+    "Sovellus ei tarkista turvallisuutta. Katso välineet ennen leikkimistä."
+   ],
+   [
+    "Meneekö ilmoitus kunnalle?",
+    "Ei. Korjauksista ilmoita leikkipuiston ylläpitäjälle."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "kyllä",
+  "no": "ei",
+  "limited": "rajoitettu",
+  "sand": "hiekka",
+  "grass": "nurmi",
+  "rubber": "kumi",
+  "tartan": "tartan",
+  "woodchips": "puuhake",
+  "gravel": "sora",
+  "concrete": "betoni"
+ },
+ "filters": {
+  "fence": "🚧 Aidattu",
+  "lit": "💡 Valaistu",
+  "wc": "♿ Esteetön"
+ }
+}

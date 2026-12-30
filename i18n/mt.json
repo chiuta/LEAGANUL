@@ -1,0 +1,62 @@
+{
+ "tagline": "bandli fil-qrib",
+ "singular": "Parkeġġ tal-logħob",
+ "fields": {
+  "surface": "Wiċċ tal-art",
+  "min_age": "Età minima",
+  "max_age": "Età massima",
+  "fenced": "Imdawwar b’ilqugħ",
+  "lit": "Imdawwal",
+  "wheelchair": "Aċċess bis-siġġu tar-roti",
+  "opening_hours": "Ħinijiet",
+  "operator": "Operatur"
+ },
+ "reports": {
+  "ok": "✅ Tajjeb",
+  "broken": "🔧 Tagħmir miksur",
+  "closed": "⛔ Magħluq"
+ },
+ "landing": {
+  "headline": "Fejn se nilagħbu llum?",
+  "lead": "Postijiet tal-logħob fir-Rumanija, kif immarkati f’OpenStreetMap, flimkien mal-istat irrappurtat min-nies.",
+  "cards": [
+   [
+    "🔧",
+    "Hemm xi ħaġa miksura?",
+    "Irrapporta tagħmir bil-ħsara jew post tal-logħob magħluq."
+   ],
+   [
+    "🗺️",
+    "Qribek",
+    "Sib l-eqreb post tal-logħob fuq il-mappa."
+   ]
+  ],
+  "faq": [
+   [
+    "Huma sikuri?",
+    "L-app ma tiċċekkjax is-sigurtà. Ħares lejn it-tagħmir qabel tilgħab."
+   ],
+   [
+    "Rapport jasal għand il-kunsill?",
+    "Le. Għat-tiswijiet, għarraf lil min jamministra l-post."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "iva",
+  "no": "le",
+  "limited": "limitat",
+  "sand": "ramel",
+  "grass": "ħaxix",
+  "rubber": "lastiku",
+  "tartan": "tartan",
+  "woodchips": "laqx tal-injam",
+  "gravel": "żrar",
+  "concrete": "konkrit"
+ },
+ "filters": {
+  "fence": "🚧 Imdawwar",
+  "lit": "💡 Imdawwal",
+  "wc": "♿ Aċċessibbli"
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "tagline": "legepladser i nærheden",
+ "singular": "Legeplads",
+ "fields": {
+  "surface": "Underlag",
+  "min_age": "Mindstealder",
+  "max_age": "Højeste alder",
+  "fenced": "Indhegnet",
+  "lit": "Belyst",
+  "wheelchair": "Kørestolsadgang",
+  "opening_hours": "Åbningstider",
+  "operator": "Operatør"
+ },
+ "reports": {
+  "ok": "✅ I orden",
+  "broken": "🔧 Ødelagt udstyr",
+  "closed": "⛔ Lukket"
+ },
+ "landing": {
+  "headline": "Hvor skal vi lege i dag?",
+  "lead": "Legepladser i Rumænien, som registreret i OpenStreetMap, plus tilstanden indberettet af folk.",
+  "cards": [
+   [
+    "🔧",
+    "Er noget i stykker?",
+    "Indberet beskadiget udstyr eller en lukket legeplads."
+   ],
+   [
+    "🗺️",
+    "Tæt på dig",
+    "Find den nærmeste legeplads på kortet."
+   ]
+  ],
+  "faq": [
+   [
+    "Er de sikre?",
+    "Appen kontrollerer ikke sikkerheden. Se udstyret efter, før I leger."
+   ],
+   [
+    "Når en indberetning frem til kommunen?",
+    "Nej. Kontakt den, der driver legepladsen, for reparationer."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nej",
+  "limited": "begrænset",
+  "sand": "sand",
+  "grass": "græs",
+  "rubber": "gummi",
+  "tartan": "tartan",
+  "woodchips": "træflis",
+  "gravel": "grus",
+  "concrete": "beton"
+ },
+ "filters": {
+  "fence": "🚧 Indhegnet",
+  "lit": "💡 Belyst",
+  "wc": "♿ Tilgængelig"
+ }
+}

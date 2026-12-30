@@ -1,0 +1,62 @@
+{
+ "tagline": "žaidimų aikštelės netoliese",
+ "singular": "Žaidimų aikštelė",
+ "fields": {
+  "surface": "Danga",
+  "min_age": "Mažiausias amžius",
+  "max_age": "Didžiausias amžius",
+  "fenced": "Aptverta",
+  "lit": "Apšviesta",
+  "wheelchair": "Pritaikyta neįgaliųjų vežimėliui",
+  "opening_hours": "Darbo laikas",
+  "operator": "Operatorius"
+ },
+ "reports": {
+  "ok": "✅ Gerai",
+  "broken": "🔧 Sugedę įrenginiai",
+  "closed": "⛔ Uždaryta"
+ },
+ "landing": {
+  "headline": "Kur šiandien žaisime?",
+  "lead": "Žaidimų aikštelės Rumunijoje pagal OpenStreetMap ir žmonių pranešta jų būklė.",
+  "cards": [
+   [
+    "🔧",
+    "Kas nors sulūžo?",
+    "Praneškite apie apgadintus įrenginius ar uždarytą aikštelę."
+   ],
+   [
+    "🗺️",
+    "Netoli jūsų",
+    "Raskite žemėlapyje artimiausią aikštelę."
+   ]
+  ],
+  "faq": [
+   [
+    "Ar jos saugios?",
+    "Programėlė saugumo netikrina. Prieš žaisdami apžiūrėkite įrenginius."
+   ],
+   [
+    "Ar pranešimas pasiekia savivaldybę?",
+    "Ne. Dėl remonto kreipkitės į aikštelės prižiūrėtoją."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "taip",
+  "no": "ne",
+  "limited": "ribota",
+  "sand": "smėlis",
+  "grass": "žolė",
+  "rubber": "guma",
+  "tartan": "tartanas",
+  "woodchips": "medžio drožlės",
+  "gravel": "žvyras",
+  "concrete": "betonas"
+ },
+ "filters": {
+  "fence": "🚧 Aptverta",
+  "lit": "💡 Apšviesta",
+  "wc": "♿ Pritaikyta"
+ }
+}

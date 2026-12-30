@@ -1,0 +1,62 @@
+{
+ "tagline": "rotaļu laukumi tuvumā",
+ "singular": "Rotaļu laukums",
+ "fields": {
+  "surface": "Segums",
+  "min_age": "Mazākais vecums",
+  "max_age": "Lielākais vecums",
+  "fenced": "Iežogots",
+  "lit": "Apgaismots",
+  "wheelchair": "Pieejams ratiņkrēslā",
+  "opening_hours": "Darba laiks",
+  "operator": "Apsaimniekotājs"
+ },
+ "reports": {
+  "ok": "✅ Kārtībā",
+  "broken": "🔧 Bojātas iekārtas",
+  "closed": "⛔ Slēgts"
+ },
+ "landing": {
+  "headline": "Kur šodien spēlēsimies?",
+  "lead": "Rotaļu laukumi Rumānijā pēc OpenStreetMap, kā arī cilvēku ziņotais stāvoklis.",
+  "cards": [
+   [
+    "🔧",
+    "Kaut kas salauzts?",
+    "Ziņo par bojātu iekārtu vai slēgtu laukumu."
+   ],
+   [
+    "🗺️",
+    "Tavā tuvumā",
+    "Atrodi kartē tuvāko rotaļu laukumu."
+   ]
+  ],
+  "faq": [
+   [
+    "Vai tie ir droši?",
+    "Lietotne drošību nepārbauda. Pirms rotaļām apskati iekārtas."
+   ],
+   [
+    "Vai ziņojums nonāk pašvaldībā?",
+    "Nē. Par remontu ziņo laukuma apsaimniekotājam."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jā",
+  "no": "nē",
+  "limited": "ierobežota",
+  "sand": "smiltis",
+  "grass": "zāle",
+  "rubber": "gumija",
+  "tartan": "tartāns",
+  "woodchips": "koka šķelda",
+  "gravel": "grants",
+  "concrete": "betons"
+ },
+ "filters": {
+  "fence": "🚧 Iežogots",
+  "lit": "💡 Apgaismots",
+  "wc": "♿ Pieejams"
+ }
+}

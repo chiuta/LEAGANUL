@@ -1,0 +1,62 @@
+{
+ "tagline": "clóis súgartha in aice láimhe",
+ "singular": "Clós súgartha",
+ "fields": {
+  "surface": "Dromchla",
+  "min_age": "Aois íosta",
+  "max_age": "Aois uasta",
+  "fenced": "Faoi fhál",
+  "lit": "Soilsithe",
+  "wheelchair": "Rochtain do chathaoir rothaí",
+  "opening_hours": "Uaireanta",
+  "operator": "Oibreoir"
+ },
+ "reports": {
+  "ok": "✅ Ceart",
+  "broken": "🔧 Trealamh briste",
+  "closed": "⛔ Dúnta"
+ },
+ "landing": {
+  "headline": "Cá súgróimid inniu?",
+  "lead": "Clóis súgartha sa Rómáin, mar atá in OpenStreetMap, móide an staid a thuairiscíonn daoine.",
+  "cards": [
+   [
+    "🔧",
+    "Rud éigin briste?",
+    "Tuairiscigh trealamh damáiste nó clós dúnta."
+   ],
+   [
+    "🗺️",
+    "In aice leat",
+    "Aimsigh an clós súgartha is gaire ar an léarscáil."
+   ]
+  ],
+  "faq": [
+   [
+    "An bhfuil siad sábháilte?",
+    "Ní sheiceálann an aip sábháilteacht. Féach ar an trealamh roimh súgradh."
+   ],
+   [
+    "An sroicheann tuairisc halla an bhaile?",
+    "Ní shroicheann. Le haghaidh deisiúchán, cuir an té a reáchtálann an clós ar an eolas."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "tá",
+  "no": "níl",
+  "limited": "teoranta",
+  "sand": "gaineamh",
+  "grass": "féar",
+  "rubber": "rubar",
+  "tartan": "tartan",
+  "woodchips": "sliseanna adhmaid",
+  "gravel": "gairbhéal",
+  "concrete": "coincréit"
+ },
+ "filters": {
+  "fence": "🚧 Faoi fhál",
+  "lit": "💡 Soilsithe",
+  "wc": "♿ Inrochtana"
+ }
+}

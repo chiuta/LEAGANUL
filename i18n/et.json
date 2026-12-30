@@ -1,0 +1,62 @@
+{
+ "tagline": "mänguväljakud läheduses",
+ "singular": "Mänguväljak",
+ "fields": {
+  "surface": "Aluspind",
+  "min_age": "Alumine vanusepiir",
+  "max_age": "Ülemine vanusepiir",
+  "fenced": "Aiaga piiratud",
+  "lit": "Valgustatud",
+  "wheelchair": "Ratastooliga ligipääs",
+  "opening_hours": "Lahtiolekuajad",
+  "operator": "Haldaja"
+ },
+ "reports": {
+  "ok": "✅ Korras",
+  "broken": "🔧 Katkised atraktsioonid",
+  "closed": "⛔ Suletud"
+ },
+ "landing": {
+  "headline": "Kus täna mängime?",
+  "lead": "Rumeenia mänguväljakud OpenStreetMapi järgi ning inimeste teatatud seisund.",
+  "cards": [
+   [
+    "🔧",
+    "Midagi katki?",
+    "Teata kahjustatud atraktsioonist või suletud mänguväljakust."
+   ],
+   [
+    "🗺️",
+    "Sinu lähedal",
+    "Leia kaardilt lähim mänguväljak."
+   ]
+  ],
+  "faq": [
+   [
+    "Kas need on ohutud?",
+    "Rakendus ohutust ei kontrolli. Vaata atraktsioonid enne mängimist üle."
+   ],
+   [
+    "Kas teade jõuab vallavalitsusse?",
+    "Ei. Remondiks teavita mänguväljaku haldajat."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jah",
+  "no": "ei",
+  "limited": "piiratud",
+  "sand": "liiv",
+  "grass": "muru",
+  "rubber": "kumm",
+  "tartan": "tartaan",
+  "woodchips": "puiduhake",
+  "gravel": "kruus",
+  "concrete": "betoon"
+ },
+ "filters": {
+  "fence": "🚧 Aiaga",
+  "lit": "💡 Valgustatud",
+  "wc": "♿ Ligipääsetav"
+ }
+}

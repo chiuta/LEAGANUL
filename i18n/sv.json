@@ -1,0 +1,62 @@
+{
+ "tagline": "lekplatser i närheten",
+ "singular": "Lekplats",
+ "fields": {
+  "surface": "Underlag",
+  "min_age": "Lägsta ålder",
+  "max_age": "Högsta ålder",
+  "fenced": "Inhägnad",
+  "lit": "Belyst",
+  "wheelchair": "Rullstolsanpassat",
+  "opening_hours": "Öppettider",
+  "operator": "Operatör"
+ },
+ "reports": {
+  "ok": "✅ Bra",
+  "broken": "🔧 Trasig utrustning",
+  "closed": "⛔ Stängt"
+ },
+ "landing": {
+  "headline": "Var ska vi leka i dag?",
+  "lead": "Lekplatser i Rumänien från OpenStreetMap, plus skicket som folk rapporterar.",
+  "cards": [
+   [
+    "🔧",
+    "Är något trasigt?",
+    "Rapportera skadad utrustning eller en stängd lekplats."
+   ],
+   [
+    "🗺️",
+    "Nära dig",
+    "Hitta närmaste lekplats på kartan."
+   ]
+  ],
+  "faq": [
+   [
+    "Är de säkra?",
+    "Appen kontrollerar inte säkerheten. Titta på utrustningen innan ni leker."
+   ],
+   [
+    "Når en rapport kommunen?",
+    "Nej. Kontakta den som sköter lekplatsen för reparation."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nej",
+  "limited": "begränsat",
+  "sand": "sand",
+  "grass": "gräs",
+  "rubber": "gummi",
+  "tartan": "tartan",
+  "woodchips": "träflis",
+  "gravel": "grus",
+  "concrete": "betong"
+ },
+ "filters": {
+  "fence": "🚧 Inhägnad",
+  "lit": "💡 Belyst",
+  "wc": "♿ Tillgänglig"
+ }
+}
